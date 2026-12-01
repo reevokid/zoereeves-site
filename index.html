@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zoë Reeves Relationship Coaching | Couples coaching online across Canada</title>
-<meta name="description" content="Relationship coaching for couples and individuals, by video anywhere in Canada. Packages from $890. Book a free 30-minute discovery call with Zoë Reeves.">
+<meta name="description" content="Relationship coaching for couples and individuals, by video anywhere in Canada. Sliding-scale sessions from $65. Book a free 30-minute discovery call with Zoë Reeves.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
@@ -101,7 +101,13 @@
   .service .price .pkg { font-weight: 600; color: var(--brown-dark); }
   .service .price .detail { margin-top: 4px; font-size: 15px; }
   .service .price .amt { font-family: var(--display); font-weight: 600; font-variant-numeric: lining-nums; font-size: 34px; line-height: 1; color: var(--brown); white-space: nowrap; }
+  .price.single { border-bottom: 0; padding-bottom: 14px; }
+  .tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding-bottom: 20px; border-bottom: 1px solid rgba(74,47,25,.22); }
+  .tier { background: var(--cream); padding: 14px 8px 16px; text-align: center; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; }
+  .service .tier .lvl { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; line-height: 1.3; }
+  .service .tier .amt { font-family: var(--display); font-weight: 600; font-variant-numeric: lining-nums; font-size: 32px; line-height: 1; color: var(--brown); }
   .services-note { margin: 56px auto 0; max-width: 640px; text-align: center; font-size: 15px; }
+  .services-note + .services-note { margin-top: 14px; }
 
   /* FAQ */
   .faq { background: var(--card); padding: 100px 0; }
@@ -237,12 +243,16 @@
         <p>Maybe you're arguing more than you'd like, or you've started to feel more like roommates than partners. Together we'll work out what's really going on and how to get closer again.</p>
         <div class="prices">
           <div class="price">
-            <div><p class="pkg">Back in Step package</p><p class="detail">Six 75-minute sessions over about 12 weeks, with email check-ins in between</p></div>
-            <p class="amt">$1,250</p>
+            <div><p class="pkg">Back in Step package</p><p class="detail">Six 75-minute sessions over about 12 weeks, with email check-ins in between. Or three payments of $240.</p></div>
+            <p class="amt">$720</p>
           </div>
-          <div class="price">
-            <div><p class="pkg">Single session</p><p class="detail">75 minutes</p></div>
-            <p class="amt">$225</p>
+          <div class="price single">
+            <div><p class="pkg">Single session</p><p class="detail">75 minutes. Choose the rate that fits your budget.</p></div>
+          </div>
+          <div class="tiers">
+            <div class="tier"><p class="lvl">Reduced</p><p class="amt">$95</p></div>
+            <div class="tier"><p class="lvl">Standard</p><p class="amt">$135</p></div>
+            <div class="tier"><p class="lvl">Pay it forward</p><p class="amt">$175</p></div>
           </div>
         </div>
       </article>
@@ -253,18 +263,23 @@
         <p>Ever wonder why you keep ending up in the same kind of relationship? We'll look at where your patterns come from, what you actually need, and go at a pace that feels right for you.</p>
         <div class="prices">
           <div class="price">
-            <div><p class="pkg">Your Patterns package</p><p class="detail">Six 60-minute sessions over about 10 weeks</p></div>
-            <p class="amt">$890</p>
+            <div><p class="pkg">Your Patterns package</p><p class="detail">Six 60-minute sessions over about 10 weeks. Or three payments of $170.</p></div>
+            <p class="amt">$510</p>
           </div>
-          <div class="price">
-            <div><p class="pkg">Single session</p><p class="detail">60 minutes</p></div>
-            <p class="amt">$160</p>
+          <div class="price single">
+            <div><p class="pkg">Single session</p><p class="detail">60 minutes. Choose the rate that fits your budget.</p></div>
+          </div>
+          <div class="tiers">
+            <div class="tier"><p class="lvl">Reduced</p><p class="amt">$65</p></div>
+            <div class="tier"><p class="lvl">Standard</p><p class="amt">$95</p></div>
+            <div class="tier"><p class="lvl">Pay it forward</p><p class="amt">$125</p></div>
           </div>
         </div>
       </article>
     </div>
     <div class="wrap">
-      <p class="services-note">Prices are in Canadian dollars. Sessions are by video, so you can work with me from anywhere in Canada. Packages can be paid upfront or in two instalments.</p>
+      <p class="services-note">Coaching isn't covered by most benefit plans, so I've priced it to be affordable out of pocket. For single sessions, pick the rate that fits your budget. You don't need to explain or show proof. If you can pay more, the pay-it-forward rate helps keep reduced spots open for others.</p>
+      <p class="services-note">Reduced spots are limited. If they're full, I'll let you know when one opens. Prices are in Canadian dollars. Sessions are by video, so you can work with me from anywhere in Canada.</p>
     </div>
   </section>
 
